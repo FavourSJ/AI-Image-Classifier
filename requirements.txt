@@ -1,0 +1,6 @@
+streamlit>=1.36
+numpy>=1.26
+pillow>=10.0
+opencv-python-headless>=4.9
+tensorflow>=2.18,<2.20
+tensorflow-metal>=1.1; platform_system == "Darwin" and platform_machine == "arm64"
